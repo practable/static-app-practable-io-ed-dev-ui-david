@@ -1,0 +1,211 @@
+{
+"name": "roles", 
+"version": "1.0", 
+"date": 1751017686, 
+"aud": "https://app.practable.io/ed0/scenario-default-1.0",
+"roles": [
+    {
+      "roleId": "seismologist",
+      "roleTitle": "The Disgraced Seismologist",
+      "roleDescription": "Lead Scientist attempting to reactivate a dormant geo-weapon.",
+      "logoColor": "#bac91c",
+      "brief": "Once the world's leading expert on Titan biology, they were stripped of their credentials for predicting an attack that never happened. Now, they are the only one who understands the creature's frequency patterns and must convince the military to let them deploy an experimental sonic resonance device before the city is leveled.",
+      "pressures": [
+        "Fighting against institutional dismissal and active removal from the command center by superiors who distrust their past errors",
+        "A ticking clock as the creature's biological rhythm accelerates, leaving only minutes to calibrate the weapon",
+        "Personal guilt over a family member trapped in the evacuation zone they initially advised was safe"
+      ],
+      "favours": "integrity",
+      "against": "resonance",
+      "skill": "dataAnalysis",
+      "voteFactor": 1,
+      "end_conditions": {
+        "win": {
+          "integrity": { "greaterThan": true, "value": 65 },
+          "resonance": { "greaterThan": false, "value": 25 }
+        },
+        "ruin": {
+          "resonance": { "greaterThan": true, "value": 75 }
+        }
+      },
+      "end_descriptions": {
+        "win": "Vindicated at last, the Seismologist watches as their predictive models are adopted into new national safety protocols. Their name is cleared, and they are reinstated as the leading authority on Titan behavior, finally able to grieve their past losses with peace.",
+        "lose": "Though the city survives, the method used to stop Godzilla ignored their scientific approach entirely. They are left questioning their life's work, sidelined by politicians who preferred brute force over their nuanced theories, fading into obscurity once more.",
+        "ruin": "The resonance cascade they failed to predict correctly triggers a secondary collapse that kills thousands. Blamed for the oversight, they are arrested for criminal negligence, their final broadcast a desperate, unheeded warning lost in the rubble of their own reputation."
+      }
+    },
+    {
+      "roleId": "journalist",
+      "roleTitle": "The Embedded Investigative Journalist",
+      "roleDescription": "Media correspondent broadcasting live from the exclusion zone.",
+      "logoColor": "#54ab0c",
+      "brief": "While mainstream media focuses on panic and evacuation routes, this journalist is live-streaming evidence that the government knew about the threat weeks ago. Their goal is to force transparency and prevent a cover-up that might sacrifice civilians to save a secret military project.",
+      "pressures": [
+        "Physical danger of being in the collapse zone while trying to maintain a live signal.",
+        "Pressure from editors to sensationalize the horror for ratings rather than report the factual conspiracy.",
+        "Ethical conflict between saving a source who holds the proof and getting the story out to the public before martial law cuts all communications."
+      ],
+      "favours": "cohesion",
+      "against": "",
+      "skill": "communication",
+      "voteFactor": 1,
+      "end_conditions": {
+        "win": {
+          "cohesion": { "greaterThan": true, "value": 65 }
+        },
+        "ruin": {
+          "cohesion": { "greaterThan": false, "value": 15 }
+        }
+      },
+      "end_descriptions": {
+        "win": "Their footage becomes the defining historical record of the attack, sparking widespread reforms in government transparency. They win a Pulitzer for their bravery, immortalized as the voice that held power accountable during humanity's darkest hour.",
+        "lose": "Their story is buried under immediate reconstruction efforts; the public, exhausted by the trauma, chooses to forget rather than confront the truths uncovered. They continue reporting, but their expose becomes a footnote in history.",
+        "ruin": "The chaos ignited by their broadcast leads directly to riots that cost innocent lives. Vilified by the surviving public as a fearmonger, they are forced into hiding, their career and credibility utterly destroyed by the anarchy they unleashed."
+      }
+    },
+    {
+      "roleId": "senator",
+      "roleTitle": "The Crisis Management Senator",
+      "roleDescription": "High-ranking politician enforcing emergency martial law.",
+      "logoColor": "#10dbc7",
+      "brief": "Tasked with maintaining order during the chaos, this politician must balance civil liberties with the need for total control. They are driving the enactment of 'Protocol Zero', which authorizes the use of nuclear ordinances within city limits if the creature cannot lured away, a decision that could kill thousands to save millions.",
+      "pressures": [
+        "Intense lobbying from the military to authorize immediate nuclear strikes versus public outcry against collateral damage.",
+        "The threat of impeachment or historical infamy if the decision leads to mass casualties.",
+        "Managing a fractured cabinet where members are leaking information to the press to undermine their authority."
+      ],
+      "favours": "cohesion",
+      "against": "contamination",
+      "skill": "decisionMaking",
+      "voteFactor": 1,
+      "end_conditions": {
+        "win": {
+          "cohesion": { "greaterThan": true, "value": 60 },
+          "contamination": { "greaterThan": false, "value": 30 }
+        },
+        "ruin": {
+          "cohesion": { "greaterThan": false, "value": 10 }
+        }
+      },
+      "end_descriptions": {
+        "win": "Hailed as the architect of the recovery, the Senator rides a wave of public support into a historic political legacy. They successfully balance martial law with human rights, becoming a global symbol of steady leadership in a crisis.",
+        "lose": "The city survives, but the economic and social cost of their decisions sparks a massive political backlash. They are forced to resign in disgrace, blamed for the harsh realities of the choices made, even if the city stands.",
+        "ruin": "Their authorization of a catastrophic strategy leads to the total collapse of civil order. Facing a coup or mob justice, the Senator is dragged from the ruins of the command center, becoming the scapegoat for a city that no longer exists."
+      }
+    },
+    {
+      "roleId": "engineer",
+      "roleTitle": "The Structural Engineer",
+      "roleDescription": "Infrastructure specialist managing evacuation corridors.",
+      "logoColor": "#115eca",
+      "brief": "Responsible for the city's skyscrapers and bridges, this character realizes that standard evacuation routes will collapse under the weight of the panic and the creature's movement. They must improvise alternative paths through unstable underground tunnels and condemned buildings to guide survivors to safety.",
+      "pressures": [
+        "Real-time structural failure data showing key bridges are seconds away from collapsing.",
+        "Conflicting orders from police to keep main roads open versus their own data proving those roads are death traps.",
+        "The moral burden of choosing which groups of survivors to direct toward limited safe zones, knowing others will be left behind."
+      ],
+      "favours": "integrity",
+      "against": "",
+      "skill": "problemSolving",
+      "voteFactor": 1,
+      "end_conditions": {
+        "win": {
+          "integrity": { "greaterThan": true, "value": 65 }
+        },
+        "ruin": {
+          "integrity": { "greaterThan": false, "value": 20 }
+        }
+      },
+      "end_descriptions": {
+        "win": "The skeleton of the city remains standing, a living monument to their expertise. They lead the reconstruction effort personally, transforming the ruins into a safer, more resilient metropolis than before the attack.",
+        "lose": "While lives were saved, the city's infrastructure is largely gutted. The Engineer spends the rest of their career managing a massive, demoralizing demolition and rebuild project, haunted by the buildings they couldn't save.",
+        "ruin": "A catastrophic structural failure under their watch causes a secondary disaster, crushing survivors in a supposed 'safe zone'. Wracked with guilt and facing professional ruin, they are blamed for the engineering failures that doomed the rescue."
+      }
+    },
+    {
+      "roleId": "technician",
+      "roleTitle": "The Bio-Acoustic Technician",
+      "roleDescription": "Junior researcher operating the communication array.",
+      "logoColor": "#ad15cf",
+      "brief": "Working under the disgraced seismologist, this character is the hands-on operator of the sonic weapon. They discover that the creature isn't attacking out of aggression but is reacting to a specific human-made frequency. Their drive is to alter the signal to soothe rather than attack the entity, contradicting military orders to destroy it.",
+      "pressures": [
+        "Direct threats from military personnel to cease 'interference' and let the weapon fire.",
+        "Equipment failure due to the electromagnetic pulse generated by the creature's approach.",
+        "The fear that their unproven theory of communication is wrong, and their delay will result in total destruction."
+      ],
+      "favours": "",
+      "against": "resonance",
+      "skill": "logistics",
+      "voteFactor": 1,
+      "end_conditions": {
+        "win": {
+          "resonance": { "greaterThan": false, "value": 25 }
+        },
+        "ruin": {
+          "resonance": { "greaterThan": true, "value": 75 }
+        }
+      },
+      "end_descriptions": {
+        "win": "The sonic weapon works exactly as theorized, neutralizing the threat without a single drop of radioactive fallout. The Technician becomes a pioneer in non-lethal Titan deterrence, revolutionizing future defense strategies worldwide.",
+        "lose": "The weapon manages to drive the creature away, but the technology is deemed too unreliable or costly for public trust after the crisis. The Technician's research is shelved, overshadowed by more 'traditional' military solutions.",
+        "ruin": "The power overload causes the sonic array to explode, not only failing to stop the creature but causing a localized radioactive leak. Blamed for the technological disaster, the Technician is left to live with the knowledge that their 'clean' solution became another source of contamination."
+      }
+    },
+    {
+      "roleId": "administrator",
+      "roleTitle": "The Emergency Medical Coordinator",
+      "roleDescription": "Hospital administrator triaging mass casualties.",
+      "logoColor": "#c41061",
+      "brief": "Located in a field hospital just outside the blast zone, this character is overwhelmed by the influx of injured. They must enforce brutal triage protocols, deciding who receives limited resources and who is left to wait, all while organizing a secondary evacuation if the creature changes direction toward the medical tents.",
+      "pressures": [
+        "Severe shortage of blood, anesthesia, and surgical staff compared to the volume of incoming patients.",
+        "Panic among the walking wounded threatening to overrun the sterile zones and halt operations.",
+        "The emotional toll of making life-or-death decisions every few seconds while receiving news that their own home has been destroyed."
+      ],
+      "favours": "cohesion",
+      "against": "contamination",
+      "skill": "leadership",
+      "voteFactor": 1,
+      "end_conditions": {
+        "win": {
+          "cohesion": { "greaterThan": true, "value": 60 },
+          "contamination": { "greaterThan": false, "value": 25 }
+        },
+        "ruin": {
+          "cohesion": { "greaterThan": false, "value": 10 }
+        }
+      },
+      "end_descriptions": {
+        "win": "Countless lives are saved due to their unwavering triage decisions. They are celebrated as a hero of the crisis, later founding a renowned institute for disaster medicine based on the lessons learned in the field hospital.",
+        "lose": "Despite their best efforts, the chaos of the city overwhelms their medical resources, leading to a higher casualty count than anticipated. They retreat from public service, suffering from the compounded trauma of an impossible, losing battle.",
+        "ruin": "The complete breakdown of order during triage leads to a stampede or riot within the hospital itself, resulting in a massacre under their own roof. Unable to live with the horror of a decision that cost so many lives, they are consumed by guilt and vanish from public life entirely."
+      }
+    }
+  ],
+"skills": [
+    {
+      "skillName": "decisionMaking",
+      "skillDescription": "Once per game you can make the decision for an event unilaterally."
+    }, 
+    {
+      "skillName": "communication",
+      "skillDescription": "Once per game you can send 3 additional messages for that round"
+    }, 
+    {
+      "skillName": "dataAnalysis",
+      "skillDescription": "Once per game you can see what the event scoring effects for one of the decisions will be"
+    }, 
+    {
+      "skillName": "logistics",
+      "skillDescription": "Once per game you can randomly add +10 to a score. This could be a positive or negative effect."
+    }, 
+    {
+      "skillName": "problemSolving",
+      "skillDescription": "Once per game you can access Secret documents"
+    }, 
+    {
+      "skillName": "leadership",
+      "skillDescription": "Once per game you can see how other roles intend to vote."
+    }
+]
+}

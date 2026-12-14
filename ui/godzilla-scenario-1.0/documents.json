@@ -1,0 +1,123 @@
+{
+"name": "documents", 
+"version": "1.0", 
+"date": 1751017686, 
+"aud": "https://app.practable.io/ed0/scenario-default-1.0",
+"documents": [
+  {
+    "documentId": "map-01",
+    "eventId": [
+      "resonance-cascade",
+      "truth-leak",
+      "downtown-breach",
+      "skyway-collapse",
+      "power-criticality",
+      "hospital-breach"
+    ],
+    "documentTitle": "City Map",
+    "documentType": "map",
+    "documentDescription": "Official OS Map of Seismic Protocol.",
+    "filePath": "/documents/SeismicProtocolMap.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "news-clipping-01",
+    "eventId": ["downtown-breach"],
+    "documentTitle": "The Daily Siren",
+    "documentType": "newspaper",
+    "documentDescription": "The paper that shouts for you",
+    "filePath": "/documents/HeadlinesOne.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "news-clipping-02",
+    "eventId": ["downtown-breach"],
+    "documentTitle": "The Metropolitan Chronicle",
+    "documentType": "newspaper",
+    "documentDescription": "Broadsheet newspaper",
+    "filePath": "/documents/HeadlinesTwo.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "news-clipping-03",
+    "eventId": ["power-criticality"],
+    "documentTitle": "The Westside Courier",
+    "documentType": "newspaper",
+    "documentDescription": "Your neighbourhood, your news",
+    "filePath": "/documents/HeadlinesThree.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "call-transcript-01",
+    "eventId": ["truth-leak"],
+    "documentTitle": "Intercept Report",
+    "documentType": "message",
+    "documentDescription": "Intercepted call transcript",
+    "filePath": "/documents/InterceptedCallTranscript.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "report-01",
+    "eventId": ["power-criticality"],
+    "documentTitle": "Power grid report",
+    "documentType": "datasheet",
+    "documentDescription": "Report on power capacity for city districts",
+    "filePath": "/documents/PowerCriticalityGridReport.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "report-02",
+    "eventId": ["resonance-cascade"],
+    "documentTitle": "Tunnel survey report",
+    "documentType": "datasheet",
+    "documentDescription": "Report on the structural integrity of the city tunnels",
+    "filePath": "/documents/TunnelSurveyReport.pdf",
+    "hidden": false
+  },
+  {
+    "documentId": "hidden-01",
+    "eventId": ["truth-leak"],
+    "documentTitle": "Secret",
+    "documentType": "datasheet",
+    "documentDescription": "Top secret report",
+    "filePath": "/documents/01_TOP_SECRET_STRUCTURAL_INTEGRITY.pdf",
+    "hidden": true
+  },
+  {
+    "documentId": "hidden-02",
+    "eventId": ["skyway-collapse"],
+    "documentTitle": "Secret",
+    "documentType": "datasheet",
+    "documentDescription": "Top secret report",
+    "filePath": "/documents/02_TOP_SECRET_CIVIL_COHESION.pdf",
+    "hidden": true
+  },
+  {
+    "documentId": "hidden-03",
+    "eventId": ["hospital-breach"],
+    "documentTitle": "Secret",
+    "documentType": "datasheet",
+    "documentDescription": "Top secret report",
+    "filePath": "/documents/03_TOP_SECRET_COLLATERAL_CONTAMINATION.pdf",
+    "hidden": true
+  },
+  {
+    "documentId": "hidden-04",
+    "eventId": ["power-criticality"],
+    "documentTitle": "Secret",
+    "documentType": "datasheet",
+    "documentDescription": "Top secret report",
+    "filePath": "/documents/04_TOP_SECRET_BIOENERGETIC_RESONANCE.pdf",
+    "hidden": true
+  },
+  {
+    "documentId": "hidden-05",
+    "eventId": ["downtown-breach"],
+    "documentTitle": "Secret",
+    "documentType": "datasheet",
+    "documentDescription": "Top secret report",
+    "filePath": "/documents/05_TOP_SECRET_ALL.pdf",
+    "hidden": true
+  }
+]
+}
