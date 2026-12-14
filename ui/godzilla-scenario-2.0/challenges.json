@@ -1,0 +1,338 @@
+{
+  "truth-leak": {
+    "title": "Assemble the transmission",
+    "source": "Broadcast desk \u00b7 Editorial checklist",
+    "brief": "The public feed is on hold. Assemble a packet that the broadcast desk can process.",
+    "evidence": "The rescue bulletin can go out with a verified summary. Raw records require the complete statement and the live feed. A hold order takes only the incident reference and stays on the internal channel.",
+    "controls": [
+      {
+        "label": "Evidence",
+        "items": [
+          "Raw records",
+          "Verified summary",
+          "Incident reference"
+        ]
+      },
+      {
+        "label": "Message",
+        "items": [
+          "Rescue bulletin",
+          "Hold order",
+          "Complete statement"
+        ]
+      },
+      {
+        "label": "Channel",
+        "items": [
+          "Internal channel",
+          "Public bulletin",
+          "Live feed"
+        ]
+      }
+    ],
+    "solutions": {
+      "transparency-broadcast": [
+        0,
+        2,
+        2
+      ],
+      "controlled-release": [
+        1,
+        0,
+        1
+      ],
+      "information-blackout": [
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  "resonance-cascade": {
+    "title": "Trace a route through the city",
+    "source": "Command survey \u00b7 Incident routing overlay",
+    "brief": "Match a starting point, a route marker, and an endpoint on the survey overlay. Each complete route commits city resources.",
+    "evidence": "The grid station connects to the control room through marker K. The surface assembly point reaches the underground shelters through marker R. Marker M crosses the bridge into the mainland exclusion zone.",
+    "controls": [
+      {
+        "label": "Start",
+        "items": [
+          "Surface assembly point",
+          "Bridge approach",
+          "Grid station"
+        ]
+      },
+      {
+        "label": "Route marker",
+        "items": [
+          "M",
+          "K",
+          "R"
+        ]
+      },
+      {
+        "label": "Endpoint",
+        "items": [
+          "Control room",
+          "Underground shelters",
+          "Mainland exclusion zone"
+        ]
+      }
+    ],
+    "solutions": {
+      "frequency-dampening": [
+        2,
+        1,
+        0
+      ],
+      "subterranean-shelters": [
+        0,
+        2,
+        1
+      ],
+      "sacrifice-bridge": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "skyway-collapse": {
+    "title": "Pair crews with an evacuation corridor",
+    "source": "Incident desk \u00b7 Corridor access bulletin",
+    "brief": "The incident desk needs a compatible crew, access point, and destination on the dispatch board.",
+    "evidence": "The crane crew is cleared for the upper ramp and can hold access to the road convoy. The cordon crew covers the park gate and the park muster point. Transit guides have keys for the service stairs leading to the subway.",
+    "controls": [
+      {
+        "label": "Crew",
+        "items": [
+          "Crane crew",
+          "Transit guides",
+          "Cordon crew"
+        ]
+      },
+      {
+        "label": "Access point",
+        "items": [
+          "Park gate",
+          "Upper ramp",
+          "Service stairs"
+        ]
+      },
+      {
+        "label": "Destination",
+        "items": [
+          "Subway",
+          "Park muster point",
+          "Road convoy"
+        ]
+      }
+    ],
+    "solutions": {
+      "improvised-stabilization": [
+        0,
+        1,
+        2
+      ],
+      "controlled-demolition": [
+        2,
+        0,
+        1
+      ],
+      "subway-diversion": [
+        1,
+        2,
+        0
+      ]
+    }
+  },
+  "hospital-breach": {
+    "title": "Allocate the evacuation teams",
+    "source": "Field hospital \u00b7 Transport board",
+    "brief": "Dispatch two transport teams. Set each team's assignment and reserve the receiving area that can accept the resulting transfers.",
+    "evidence": "The intensive-care annex accepts critical transfers only. The relief hall accepts ambulatory patients only. The split reception point can receive both groups, provided one team is assigned to each group. For split transfers, Alpha has priority access to the critical ward. Sending Bravo there introduces a delay.",
+    "controls": [
+      {
+        "label": "Team Alpha",
+        "items": [
+          "Critical transfers",
+          "Ambulatory patients"
+        ]
+      },
+      {
+        "label": "Team Bravo",
+        "items": [
+          "Ambulatory patients",
+          "Critical transfers"
+        ]
+      },
+      {
+        "label": "Receiving area",
+        "items": [
+          "Split reception point",
+          "Relief hall",
+          "Intensive-care annex"
+        ]
+      }
+    ],
+    "solutions": {
+      "critical-care": [
+        0,
+        1,
+        2
+      ],
+      "mass-evacuation": [
+        1,
+        0,
+        1
+      ],
+      "risk-all": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "power-criticality": {
+    "title": "Balance the emergency power ledger",
+    "source": "Dispatch console \u00b7 Reserve ledger",
+    "brief": "Allocate exactly eight reserve units among three circuits. The console accepts only the complete reserve profiles in the ledger.",
+    "evidence": "A protected service needs three units. If one public service is suspended, leave it at zero and assign five to the response reserve. If both services stay protected, assign both three units and put the remaining two on the unstable response circuit. Use the standard relay when a service is suspended. The unstable circuit accepts either the direct relay or the buffered relay. The buffer absorbs surges.",
+    "controls": [
+      {
+        "label": "Medical services",
+        "items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "label": "Residential services",
+        "items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "label": "Response reserve",
+        "items": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "label": "Relay",
+        "items": [
+          "Buffered",
+          "Standard",
+          "Direct"
+        ]
+      }
+    ],
+    "solutions": {
+      "divert-power-medical": [
+        0,
+        3,
+        5,
+        1
+      ],
+      "divert-power-residential": [
+        3,
+        0,
+        5,
+        1
+      ],
+      "overload-weapon-system": [
+        [
+          3,
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "downtown-breach": {
+    "title": "Authenticate the final command",
+    "source": "Command desk \u00b7 Signal key",
+    "brief": "Reconstruct a three-part authentication key from the command desk's signal log.",
+    "evidence": "The high-authority channel takes the red seal and challenge word ASH. The evacuation channel takes the white seal and challenge word EXIT. The diversion channel takes the blue seal and challenge word ECHO.",
+    "controls": [
+      {
+        "label": "Channel",
+        "items": [
+          "Evacuation",
+          "Diversion",
+          "High authority"
+        ]
+      },
+      {
+        "label": "Seal",
+        "items": [
+          "Red",
+          "White",
+          "Blue"
+        ]
+      },
+      {
+        "label": "Challenge word",
+        "items": [
+          "ECHO",
+          "ASH",
+          "EXIT"
+        ]
+      }
+    ],
+    "solutions": {
+      "tactical-strike": [
+        2,
+        0,
+        1
+      ],
+      "full-withdrawal": [
+        0,
+        1,
+        2
+      ],
+      "distraction-barrage": [
+        1,
+        2,
+        0
+      ]
+    }
+  }
+}

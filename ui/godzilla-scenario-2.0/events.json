@@ -1,0 +1,286 @@
+{
+"name": "events", 
+"version": "1.0", 
+"date": 1751017686, 
+"aud": "https://app.practable.io/ed0/scenario-default-1.0",
+"events": [
+    {
+      "eventId": "truth-leak",
+      "eventName": "The Truth Leak",
+      "eventDescription": "Proof of a government cover-up regarding the creature's arrival has been leaked to the team. The group must vote on how to handle this information immediately, knowing their choice will define public trust for the rest of the crisis.",
+      "eventTrigger": {},
+      "bannerColour": "#2c3e50",
+      "weighted_towards": ["communication"],
+      "decisions": [
+        {
+          "decisionId": "transparency-broadcast",
+          "decisionTitle": "Full Transparency Broadcast",
+          "decisionDescription": "Release all documents live, exposing the government fully regardless of the panic it causes.",
+          "decisionEffect": {
+            "cohesion": -25,
+            "integrity": -10,
+            "resonance": 10
+          },
+          "decisionOutcome": "Riots damage the city and significantly damage public cohesion and the chaos stimulates the creature."
+        },
+        {
+          "decisionId": "controlled-release",
+          "decisionTitle": "Controlled Narrative Release",
+          "decisionDescription": "Release a sanitized version that admits fault but focuses heavily on the current rescue plan to maintain order.",
+          "decisionEffect": {
+            "cohesion": 5,
+            "integrity": 0,
+            "contamination": 15
+          },
+          "decisionOutcome": "Order is maintained and an orderly evacuation maintains buildings, but a rushed military cleanup ignores safety"
+        },
+        {
+          "decisionId": "information-blackout",
+          "decisionTitle": "Total Information Blackout",
+          "decisionDescription": "Suppress the leak entirely to maintain military operational security and public calm.",
+          "decisionEffect": {
+            "cohesion": 5,
+            "integrity": 5,
+            "contamination": 25
+          },
+          "decisionOutcome": "Short-term calm and military efficiency protects key sites, but severe long-term contamination has been hidden from the public"
+        }
+      ]
+    },
+    {
+      "eventId": "resonance-cascade",
+      "eventName": "The Resonance Cascade",
+      "eventDescription": "Godzilla's footsteps are syncing with the city's natural frequency, causing skyscrapers to sway violently. The entire team is in the command center. They must unanimously or by majority vote choose a single strategy to stop the resonance before the city collapses.",
+      "eventTrigger": {},
+      "bannerColour": "#2c3e50",
+      "weighted_towards": ["dataAnalysis"],
+      "decisions": [
+        {
+          "decisionId": "frequency-dampening",
+          "decisionTitle": "Grid-Wide Frequency Dampening",
+          "decisionDescription": "Hack the city grid to emit a counter-frequency, causing a total blackout but stabilizing structures.",
+          "decisionEffect": {
+            "integrity": 8,
+            "cohesion": -20,
+            "resonance": -15
+          },
+          "decisionOutcome": "Structures saved and the creature is confused, but panic and looting hit the streets."
+        },
+        {
+          "decisionId": "subterranean-shelters",
+          "decisionTitle": "Evacuate to Subterranean Shelters",
+          "decisionDescription": "Abandon surface structures and force the entire population into old, potentially unstable tunnels.",
+          "decisionEffect": {
+            "integrity": -20,
+            "cohesion": 0,
+            "contamination": 25
+          },
+          "decisionOutcome": "People feel saved initially, but high toxic exposure in tunnels and the surface city collapses"
+        },
+        {
+          "decisionId": "sacrifice-bridge",
+          "decisionTitle": "Sacrifice the Bridge District",
+          "decisionDescription": "Detonate the main bridge to break the resonance chain, stranding thousands but saving the mainland grid.",
+          "decisionEffect": {
+            "integrity": -25,
+            "cohesion": -25,
+            "resonance": -25
+          },
+          "decisionOutcome": "Bridge is destroyed and the creature is significantly deterred, but there is total loss in public trust."
+        }
+      ]
+    },
+    {
+      "eventId": "skyway-collapse",
+      "eventName": "The Skyway Collapse",
+      "eventDescription": "The main evacuation highway is seconds away from total collapse. The team must vote on a single rescue protocol to save the thousands of cars stuck on the structure. There is no time for partial measures.",
+      "eventTrigger": {},
+      "bannerColour": "#2c3e50",
+      "weighted_towards": ["problemSolving"],
+      "decisions": [
+        {
+          "decisionId": "improvised-stabilization",
+          "decisionTitle": "Improvised Counterweight Stabilization",
+          "decisionDescription": "Risk personnel to rig heavy cranes and hold the bridge steady long enough for a slow evacuation.",
+          "decisionEffect": {
+            "integrity": 8,
+            "cohesion": 5,
+            "resonance": 10
+          },
+          "decisionOutcome": "Road is saved and morale boosted, but the delay allows the creature to get closer."
+        },
+        {
+          "decisionId": "controlled-demolition",
+          "decisionTitle": "Controlled Demolition to Soft Ground",
+          "decisionDescription": "Drop the entire section of the highway onto a park below to minimize fall damage, destroying the road but saving most lives.",
+          "decisionEffect": {
+            "integrity": -20,
+            "contamination": 20,
+            "cohesion": 0
+          },
+          "decisionOutcome": "Survivors are shaken, but safe. However, the road is destroyed and the debris adds to the contamination."
+        },
+        {
+          "decisionId": "subway-diversion",
+          "decisionTitle": "Forced Subway Diversion",
+          "decisionDescription": "Order drivers to abandon cars and run into flooding subway tunnels immediately.",
+          "decisionEffect": {
+            "integrity": -10,
+            "cohesion": -25,
+            "contamination": 20
+          },
+          "decisionOutcome": "The highway collapses causing a panicked stampede and floodwater contamination."
+        }
+      ]
+    },
+    {
+      "eventId": "hospital-breach",
+      "eventName": "The Field Hospital Breach",
+      "eventDescription": "The roof of the field hospital is collapsing. The team must vote on a triage protocol: who gets saved first? The decision must be absolute and applied to everyone immediately.",
+      "eventTrigger": {},
+      "bannerColour": "#2c3e50",
+      "weighted_towards": ["leadership"],
+      "decisions": [
+        {
+          "decisionId": "critical-care",
+          "decisionTitle": "Stabilize Critical Care Only",
+          "decisionDescription": "Save only those on life support; the walking wounded must fend for themselves.",
+          "decisionEffect": {
+            "cohesion": -20,
+            "contamination": 15,
+            "integrity": -10
+          },
+          "decisionOutcome": "The majority are angry at being abandoned and infection risk of untreated wounds has dramatically increased."
+        },
+        {
+          "decisionId": "mass-evacuation",
+          "decisionTitle": "Mass Evacuation Priority",
+          "decisionDescription": "Save everyone who can walk; leave critical patients behind as the building collapses.",
+          "decisionEffect": {
+            "cohesion": 5,
+            "contamination": 0,
+            "integrity": -25
+          },
+          "decisionOutcome": "The majority have survived but the creature rampages through the hospital killing all critical care patients."
+        },
+        {
+          "decisionId": "risk-all",
+          "decisionTitle": "Split Team and Risk All",
+          "decisionDescription": "Attempt to save both groups equally, risking the failure of both efforts due to lack of focus.",
+          "decisionEffect": [
+            {
+              "cohesion": 5,
+              "integrity": -25,
+              "resonance": 10
+            },
+            {
+              "cohesion": -30,
+              "integrity": -35,
+              "resonance": 20
+            }
+          ],
+          "decisionOutcome": [
+            "Both groups are saved just in time before the creature destroys the building",
+            "Decisions were not made fast enough and the creature destroys the hospital before anyone can escape."
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "power-criticality",
+      "eventName": "The Power Criticality",
+      "eventDescription": "The sonic weapon requires 100% city power to function, but the grid is failing. The team must vote on which sector of the city to completely black out to divert enough energy to the weapon.",
+      "eventTrigger": {},
+      "bannerColour": "#2c3e50",
+      "weighted_towards": ["logistics"],
+      "decisions": [
+        {
+          "decisionId": "divert-power-medical",
+          "decisionTitle": "Divert Power from Medical Sector",
+          "decisionDescription": "Cut power to all hospitals to charge the weapon, risking the lives of current patients.",
+          "decisionEffect": {
+            "resonance": -30,
+            "cohesion": -25,
+            "integrity": 0
+          },
+          "decisionOutcome": "The large available power has enabled maximum weapon damage, but there is outrage over the hospital deaths."
+        },
+        {
+          "decisionId": "divert-power-residential",
+          "decisionTitle": "Divert Power from Residential Zones",
+          "decisionDescription": "Blackout all residential areas to charge the weapon, causing fear and potential looting but saving hospitals.",
+          "decisionEffect": {
+            "resonance": -20,
+            "cohesion": -20,
+            "integrity": -10
+          },
+          "decisionOutcome": "The moderate power level has provide decent damage to the creature, but dark zones caused looting and damage in riots."
+        },
+        {
+          "decisionId": "overload-weapon-system",
+          "decisionTitle": "Overload the Weapon System",
+          "decisionDescription": "Feed unstable power from a damaged substation, risking a catastrophic explosion of the weapon itself for a chance at higher power.",
+          "decisionEffect": [
+            {
+              "resonance": 25,
+              "integrity": -20,
+              "cohesion": -10
+            },
+            {
+              "resonance": -20,
+              "integrity": -10,
+              "cohesion": 0
+            }
+          ],
+          "decisionOutcome": [
+            "The gamble has failed and the weapon has exploded. The creature rampages through the city.",
+            "A miracle, the creature has been hit without sacrificing any civilians, but a small amount of damage to the city was inevitable."
+          ]
+        }
+      ]
+    },
+    {
+      "eventId": "downtown-breach",
+      "eventName": "The Downtown Breach",
+      "eventDescription": "Godzilla has entered the financial district. Conventional weapons have failed. The team must vote on the level of escalation to employ, knowing this decision will determine the fate of the city center and its inhabitants.",
+      "eventTrigger": {},
+      "bannerColour": "#2c3e50",
+      "weighted_towards": ["decisionMaking"],
+      "decisions": [
+        {
+          "decisionId": "tactical-strike",
+          "decisionTitle": "Authorize Tactical Nuclear Strike",
+          "decisionDescription": "Use a nuclear device to stop the creature immediately, accepting massive radiation and casualties.",
+          "decisionEffect": {
+            "resonance": -30,
+            "contamination": 40,
+            "cohesion": -25
+          },
+          "decisionOutcome": "Creature neutralized but the city is permanently radioactive and the public are horrified at the cost"
+        },
+        {
+          "decisionId": "full-withdrawal",
+          "decisionTitle": "Full Conventional Withdrawal",
+          "decisionDescription": "Pull all forces back to save human lives, allowing the creature to destroy the district unchecked.",
+          "decisionEffect": {
+            "integrity": -35,
+            "cohesion": 5,
+            "resonance": 25
+          },
+          "decisionOutcome": "Human lives are saved but downtown is leveled and the creature is fully energized."
+        },
+        {
+          "decisionId": "distraction-barrage",
+          "decisionTitle": "Coordinated Distraction Barrage",
+          "decisionDescription": "Launch a massive, risky conventional artillery strike to distract the creature without using nuclear weapons.",
+          "decisionEffect": {
+            "resonance": 15,
+            "integrity": -25,
+            "cohesion": -15
+          },
+          "decisionOutcome": "The creature is distracted but not stopped and the public view decision making as incompetent as there is heavy collateral damage from missed shots."
+        }
+      ]
+    }
+  ]
+}

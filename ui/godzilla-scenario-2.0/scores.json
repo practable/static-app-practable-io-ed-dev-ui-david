@@ -1,0 +1,36 @@
+{
+"name": "scores", 
+"version": "1.0", 
+"date": 1751017686, 
+"aud": "https://app.practable.io/ed0/scenario-default-1.0",
+"scores": [
+    { 
+        "scoreId": "integrity", 
+        "scoreTitle": "Structural Integrity Index", 
+        "scoreDescription":"A real-time percentage representing the stability of the city's critical infrastructure (bridges, skyscrapers, power grids, and evacuation tunnels)", 
+        "scoreValue": 75, 
+        "barColor": "#27ae60" 
+    },
+    { 
+        "scoreId": "cohesion", 
+        "scoreTitle": "Civil Cohesion Metric", 
+        "scoreDescription": "A measure of public order versus chaos, ranging from 'Orderly Evacuation' to 'Total Anarchy'.",
+        "scoreValue": 75, 
+        "barColor": "#2768ae"
+        },
+    { 
+        "scoreId": "resonance", 
+        "scoreTitle": "Bio-Energetic Resonance", 
+        "scoreDescription": "A measurement of Godzilla's internal energy levels and aggression state, detected via seismic and acoustic sensors.",
+        "scoreValue": 10, 
+        "barColor": "#9919c4"
+        },
+        { 
+        "scoreId": "contamination", 
+        "scoreTitle": "Collateral Contamination Level", 
+        "scoreDescription": "The concentration of hazardous materials (radiation, toxic fuel spills, airborne asbestos from crumbling buildings) in the atmosphere and water supply.",
+        "scoreValue": 5, 
+        "barColor": "#edf106"
+        }
+]
+}

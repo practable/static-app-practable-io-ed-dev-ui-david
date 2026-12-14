@@ -1,0 +1,23 @@
+{
+"name": "scenario", 
+"version": "1.0", 
+"date": 1751017686, 
+"aud": "https://app.practable.io/ed0/scenario-default-1.0",
+"scenario": {
+         "scenarioName": "Godzilla has attacked",
+         "scenarioIntroduction": "In the trembling heart of Seismic Protocol, six disparate experts find themselves trapped in a mobile command center as Godzilla breaches the city limits, their survival inextricably linked to a series of six catastrophic decisions that will define the fate of millions. As the Disgraced Seismologist deciphers the creature's rhythmic destruction, the Embedded Investigative Journalist holds the power to shatter or save public trust, while the Crisis Management Senator bears the burden of authorizing unthinkable escalation. Alongside them, the Structural Engineer fights to keep the city's skeleton from collapsing, the Bio-Acoustic Technician scrambles to weaponize sound against a living god, and the Emergency Medical Coordinator struggles to preserve human life amidst the chaos. Together, they must vote on every critical action—from sacrificing districts to blacking out hospitals—knowing that each choice will ripple through four vital metrics: Structural Integrity, Civil Cohesion, Bio-Energetic Resonance, and Collateral Contamination. With no single 'correct' path and every role driven by conflicting pressures, the team must navigate a moral and tactical labyrinth where success is not guaranteed for all, and the difference between a saved city and a radioactive graveyard lies in their ability to agree before the ground beneath them gives way.",
+         "scenarioRoundsToPlay": 6,
+         "scenarioMaxMessagesToSend": 2,
+         "scenarioMaxScoreEffectPerRound": 50,
+         "scenarioMaxSkillActivations": 1,
+         "scenarioWinConditions": 
+            {
+               "integrity": {"greaterThan": true, "value": 70}, 
+               "cohesion": {"greaterThan": true, "value": 65}, 
+               "contamination": {"greaterThan": false, "value": 25}, 
+               "resonance": {"greaterThan": false, "value": 25}
+            },
+         "scenarioWinDescription": "MISSION STATUS: GLOBAL VICTORY ACHIEVED \n \n Against overwhelming odds, your team has successfully navigated the crisis, neutralizing the Titan threat while preserving the city's future. Though the scars of battle remain, Structural Integrity holds firm enough for reconstruction, and Collateral Contamination levels are within safe limits, allowing survivors to return home. While Civil Cohesion has been tested by the harrowing choices you made, society remains intact, proving that your collective leadership prevented total annihilation. The city of Seismic Protocol stands battered but breathing—a testament to the difficult balance you struck between immediate survival and long-term hope.",
+         "scenarioLoseDescription": "MISSION STATUS: GLOBAL FAILURE – THE CITY HAS FALLEN \n \n Despite your best efforts, the cascading crises proved insurmountable, pushing the city past the point of no return. Critical Structural Integrity has collapsed into rubble, while Collateral Contamination levels have soared, rendering the zone a permanent, uninhabitable wasteland. With Civil Cohesion shattered into anarchy and the Titan's Bio-Energetic Resonance reaching an unstoppable apex, the coordinated response failed to save the population or the infrastructure. The story of Seismic Protocol ends not in recovery, but in total devastation—a somber reminder that when consensus fractures under pressure, the cost is everything."
+      }
+}
