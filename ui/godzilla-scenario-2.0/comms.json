@@ -1,0 +1,347 @@
+{
+  "direct": {
+    "seismologist": [
+      "journalist",
+      "engineer",
+      "technician",
+      "administrator"
+    ],
+    "journalist": [
+      "seismologist",
+      "senator",
+      "engineer",
+      "technician",
+      "administrator"
+    ],
+    "senator": [
+      "journalist",
+      "engineer",
+      "administrator"
+    ],
+    "engineer": [
+      "seismologist",
+      "technician",
+      "administrator"
+    ],
+    "technician": [
+      "seismologist",
+      "engineer",
+      "administrator"
+    ],
+    "administrator": [
+      "seismologist",
+      "journalist",
+      "senator",
+      "engineer",
+      "technician"
+    ]
+  },
+  "relays": [
+    {
+      "from": [
+        "engineer",
+        "technician"
+      ],
+      "to": "journalist",
+      "via": "administrator"
+    },
+    {
+      "from": [
+        "seismologist",
+        "engineer",
+        "technician"
+      ],
+      "to": "senator",
+      "via": "administrator",
+      "events": [
+        "hospital-breach",
+        "power-criticality",
+        "downtown-breach"
+      ]
+    },
+    {
+      "from": [
+        "senator"
+      ],
+      "to": "technician",
+      "via": "engineer",
+      "events": [
+        "resonance-cascade",
+        "power-criticality"
+      ]
+    },
+    {
+      "from": [
+        "senator"
+      ],
+      "to": "seismologist",
+      "via": "engineer",
+      "events": [
+        "resonance-cascade",
+        "skyway-collapse"
+      ]
+    }
+  ],
+  "incidents": {
+    "truth-leak": {
+      "journalist": {
+        "reply": "Okay, here’s what my source said: “Use the tag for whatever we still owe the midnight van.” Find the item awaiting pickup in the shift register, then look up its collection tag in the courier docket.",
+        "note": "Your source said, “Use the tag for whatever we still owe the midnight van.” Match the entry awaiting pickup in the shift register to its collection tag in the courier docket."
+      },
+      "seismologist": {
+        "reply": "Our sensors picked up a rise in resonance when traffic surged earlier. I can’t separate panic from the rest of the disturbance yet. A release that sends everybody onto the same damaged streets is a bad experiment."
+      },
+      "senator": {
+        "reply": "Publication authority rests with command. Once the terminal is open, the permitted options are full disclosure, a verified public bulletin, or a blackout. I expect whoever recommends one to account for its effects on public order."
+      },
+      "engineer": {
+        "reply": "Put too many people on the same damaged road and it stops being an evacuation route. If you issue an alert, put a cleared route in it."
+      },
+      "technician": {
+        "reply": "The counter on my panel is hard-set to three bad entries. Then the terminal locks and the blackout takes effect. Check the tag before you hit enter."
+      },
+      "administrator": {
+        "reply": "My crews need one usable route and a receiving point with capacity. If there’s a bulletin, put those first. We’re already spending time correcting rumors."
+      }
+    },
+    "resonance-cascade": {
+      "seismologist": {
+        "reply": "Measure the gap between two crests and their height above zero. Match that period and amplitude, then shift the correction by half a cycle. I want a flat residual across the whole trace before we call it cancelled."
+      },
+      "journalist": {
+        "reply": "Here’s the story whichever way this goes: the grid costs power, the tunnels put people underground, and the bridge cuts off a neighborhood. Say upfront who’s being asked to take the hit."
+      },
+      "senator": {
+        "reply": "Command can authorize any of the three channel responses. I can defend a blackout if the projected stability is credible. The authorization must name the services and communities that lose access."
+      },
+      "engineer": {
+        "reply": "Suppressing the bridge signal buys time to isolate the crossing. After that the route is gone. Budget for people stranded on both sides."
+      },
+      "technician": {
+        "reply": "There’s one oscillator on this console. Tune one channel and check the residual end to end. A flat grid trace tells you nothing about what the bridge is doing."
+      },
+      "administrator": {
+        "reply": "I can put teams at the tunnel entrances. A quiet entrance buys time to get people through it, but we still need a receiving team that knows which passages are usable."
+      }
+    },
+    "skyway-collapse": {
+      "seismologist": {
+        "reply": "The shaking is coming in bursts. I cannot give you a reliable quiet interval. Arrange the convoy before it enters the ramp so nobody has to stop midway through a burst."
+      },
+      "journalist": {
+        "reply": "Drivers already have three rumors and two different turn instructions. Put out one hold message, name the lead vehicle, and give a single destination if people have to walk."
+      },
+      "senator": {
+        "reply": "I will sign off on surrendering the road if it preserves the evacuation corridor below. The park cordon must confirm it can receive people before I approve the switch."
+      },
+      "engineer": {
+        "reply": "I’ve sent the movement order. Scout first, Escort last, and Crane immediately ahead of Flatbed. Check the whole sheet too: bridge control and medical dispatch each impose their own priority constraints."
+      },
+      "technician": {
+        "reply": "One dispatch list goes to every vehicle. The console won’t field corrections once they’re on the ramp. Run your finger down the entire order before you transmit."
+      },
+      "administrator": {
+        "reply": "The ambulance carries people who can’t wait on the ramp. Put it ahead of the bus. I can hold the bus at the assembly point until the receiving crew is ready."
+      }
+    },
+    "hospital-breach": {
+      "seismologist": {
+        "reply": "The interval between tremors is shortening. I can’t infer which ward will fail first from the data we have. Treat one departure as the planning assumption."
+      },
+      "journalist": {
+        "reply": "Families are going to ask who made the list. Give them the capacity, who is still waiting, and what help is going back. They’ll hear a different version soon enough if we leave gaps."
+      },
+      "senator": {
+        "reply": "The receiving and transport leads have discretion over the manifest. Record who was eligible, who could be loaded, and which alternatives were available. The inquiry will require all three."
+      },
+      "engineer": {
+        "reply": "I can clear the loading bay for one departure. I won’t certify that it’ll still carry a vehicle after the next shock. Use the vehicle you can see."
+      },
+      "technician": {
+        "reply": "A monitored transfer brings its gear with it. Count the space that gear occupies before you promise a slot to somebody else."
+      },
+      "administrator": {
+        "reply": "I’ve sent the receiving worksheet. A coordinated mixed transfer needs two monitored and two ambulatory patients. Watch the single isolation bed: two patients need it, and a spare seat on the vehicle does not create a second bed."
+      }
+    },
+    "power-criticality": {
+      "seismologist": {
+        "reply": "A sustained response matters more than a short surge. Compare the expected change in resonance against what each feeder takes away from the districts. Those are separate measurements."
+      },
+      "journalist": {
+        "reply": "Say which streets lose power and what still works there. Otherwise the first person with a working phone gets to decide what everyone thinks happened."
+      },
+      "senator": {
+        "reply": "My preference is continuity of hospital service. A residential interruption requires notice and provision for those dependent on powered equipment at home. Enter those obligations in the decision log."
+      },
+      "engineer": {
+        "reply": "Follow the green line from supply to exit. If a live port points at a blank face, it’s a dangling branch. Trace every junction, not just the exit lamp."
+      },
+      "technician": {
+        "reply": "I’ve sent the legend. Route from IN, set the junction, then trace every bend to the selected feeder. MED and RES will trip on a live open port. AUX will take the connection with the service tap open, but that’s a gamble you don’t need to take."
+      },
+      "administrator": {
+        "reply": "If you take down the medical feeder, hospitals switch to their reserves immediately. I need an estimate of the interruption before I can move patients who won’t tolerate it."
+      }
+    },
+    "downtown-breach": {
+      "seismologist": {
+        "reply": "One bearing only gives you a line of possible locations. Until two independent bearings intersect, I would describe the fix as provisional."
+      },
+      "journalist": {
+        "reply": "If we pull back, give people an actual exit route and say where support is ending. Otherwise somebody will hear “withdrawal” and still stand on the corner waiting for our trucks."
+      },
+      "senator": {
+        "reply": "A verified fix authorizes deliberation on diversion, withdrawal, or strike. A single bearing supports withdrawal only. I will not sign a broader order on an unverified position."
+      },
+      "engineer": {
+        "reply": "East–west means a row on this map. North–south means a column. Put the marker at the crossing before you relay a location."
+      },
+      "technician": {
+        "reply": "My receiver logged the shelter transmission and nothing useful after that. The medical coordinator has the relay crew’s report. I can’t recover that bearing from our recording."
+      },
+      "administrator": {
+        "reply": "My crew at the Relay confirmed the beacon is on the same north–south street as the Relay. Use the shelter report for the other bearing and send me the confirmed location.",
+        "note": "Your ground crew at the Relay reported that the beacon shares the Relay’s north–south street. Pair that with the shelter report."
+      }
+    }
+  },
+  "briefings": {
+    "truth-leak": {
+      "role": "journalist",
+      "files": [
+        "shift-register",
+        "courier-docket"
+      ]
+    },
+    "resonance-cascade": {
+      "role": "seismologist",
+      "files": [
+        "wave-samples"
+      ]
+    },
+    "skyway-collapse": {
+      "role": "engineer",
+      "files": [
+        "convoy-order"
+      ]
+    },
+    "hospital-breach": {
+      "role": "administrator",
+      "files": [
+        "triage-capacity"
+      ]
+    },
+    "power-criticality": {
+      "role": "technician",
+      "files": [
+        "grid-legend"
+      ]
+    },
+    "downtown-breach": {
+      "role": "administrator",
+      "files": [
+        "beacon-bearings"
+      ]
+    }
+  },
+  "noBriefing": "I don’t have those records or the readings needed to verify them.",
+  "messages": {
+    "briefing": "Do you have any records or readings for this incident?",
+    "perspective": "What should I consider before deciding how to respond?",
+    "accountability": "What are you accountable for in this response?"
+  },
+  "referrals": {
+    "truth-leak": {
+      "administrator": "My teams only received the evacuation bulletin. The embedded journalist was following the broadcast handover and may have the original records.",
+      "technician": "I can confirm how the terminal locks, but I don’t have a password or handover log. The journalist was at the broadcast desk before it went on hold."
+    },
+    "resonance-cascade": {
+      "technician": "I received the live feed without its calibration card. The seismologist produced the calibration reference and should have a copy.",
+      "engineer": "I have building surveys rather than console readings. The seismologist can help you interpret the signal traces."
+    },
+    "skyway-collapse": {
+      "administrator": "I know which patients are on the ambulance. The structural engineer signed the order for how all the vehicles should cross."
+    },
+    "hospital-breach": {
+      "engineer": "My clearance covers the loading bay. Ask the emergency medical coordinator for the transport capacity and receiving rules.",
+      "senator": "I delegated the manifest to the emergency medical coordinator. They have the transport figures."
+    },
+    "power-criticality": {
+      "engineer": "I saw the original breaker cabinet. The technician did the last continuity checks and should have the current feeder legend.",
+      "seismologist": "I can tell you what a surge does to the creature. The technician has the feeder assignments."
+    },
+    "downtown-breach": {
+      "technician": "Our receiver missed the second bearing. The emergency medical coordinator has a separate report from a crew at the relay.",
+      "senator": "Command received a partial fix. The ground team sent its other bearing through the emergency medical coordinator."
+    }
+  },
+  "voices": {
+    "seismologist": {
+      "accountability": "My name goes under the prediction. Every time somebody calls an estimate a certainty, I get to spend another year explaining the difference.",
+      "noBriefing": "I have no verified reading or record for that request. A guess with a timestamp is still a guess.",
+      "audiences": {
+        "journalist": "Quote the uncertainty along with the numbers, please.",
+        "senator": "Senator, this is my technical assessment. Any policy authorization belongs to your office.",
+        "engineer": "You’ll want the assumptions before you sign off on anything.",
+        "technician": "Compare this with your live readings before you touch the console.",
+        "administrator": "Here is the part I can substantiate for your dispatch team."
+      }
+    },
+    "journalist": {
+      "accountability": "I owe the public a clear account of who knew what and when. I owe my sources discretion. Sometimes those obligations are on speaking terms.",
+      "noBriefing": "I’ve heard rumors, sure. I haven’t got a record I’d stake a byline on.",
+      "audiences": {
+        "seismologist": "Off the record for now. I’d rather you check this before I call it a fact.",
+        "senator": "Senator, I’ll give your office a chance to put its account on the record.",
+        "engineer": "Between us, I trust your inspection log more than the podium briefing.",
+        "technician": "Hey, console crew hears everything. Keep my source’s name out of the log.",
+        "administrator": "I’ll keep patient details out of the story. Here’s what I can share."
+      }
+    },
+    "senator": {
+      "accountability": "I am accountable for authorizing the response and defending its consequences at the inquiry. Technical execution remains with the designated lead.",
+      "noBriefing": "My office does not hold the underlying records. No release has been authorized through this channel.",
+      "audiences": {
+        "seismologist": "Doctor, give me evidence I can defend under questioning. Keep speculation out of the official record.",
+        "journalist": "For the record, this is a statement of my office’s position.",
+        "engineer": "Engineer, record your technical recommendation before sending it to my office.",
+        "technician": "This office does not issue instructions through a console operator. File any request for authorization through your lead.",
+        "administrator": "Coordinator, you have operational discretion within your remit. Flag any decision that requires my signature."
+      }
+    },
+    "engineer": {
+      "accountability": "I sign the clearance. If a structure can’t carry the load, I close it. Whoever wants it open can come down here and show me what I missed.",
+      "noBriefing": "I haven’t inspected or signed off on that record. I won’t clear it from memory.",
+      "audiences": {
+        "seismologist": "I can work with your estimates if you tell me the margin.",
+        "journalist": "You can quote my inspection. Leave the word “safe” out unless I’ve signed the clearance.",
+        "senator": "Senator, my clearance covers the physical limits. Put any override in writing.",
+        "technician": "Compare this with the markings on your end. Call me if they disagree.",
+        "administrator": "Tell me what your crews need to move and how much it weighs."
+      }
+    },
+    "technician": {
+      "accountability": "My name is on the console log. I check what the equipment actually did, stop a bad run, and tell the next shift what I changed.",
+      "noBriefing": "Nothing on my console for that. I can tell you what the equipment is doing, but I don’t have that file.",
+      "audiences": {
+        "seismologist": "Doc, I’ve got live readings. Tell me which part of the trace you trust.",
+        "journalist": "I can give you the console facts. Please don’t turn a status light into a headline.",
+        "senator": "Senator, operator’s report follows. I’ll wait for authorization before changing the live system.",
+        "engineer": "Read back what you see at your end. I’ll compare it with the panel.",
+        "administrator": "I’ll keep this short. Tell me if it changes which crews you can send."
+      }
+    },
+    "administrator": {
+      "accountability": "I track who has a bed, who has transport, and who is still waiting. If a plan leaves someone behind, I need their location and who is going back.",
+      "noBriefing": "My dispatch log doesn’t have those records. I’m keeping this channel clear for confirmed locations and requests I can act on.",
+      "audiences": {
+        "seismologist": "Give me the implications for patients and crews. I can read the rest after the transfer.",
+        "journalist": "I’ll share the operational facts. Patient names stay with my team.",
+        "senator": "Senator, I can account for the available capacity. I need your office to own any order that exceeds it.",
+        "engineer": "Tell me what route you can actually keep open. I’ll assign crews to that.",
+        "technician": "Acknowledge this on your console so dispatch knows it got through."
+      }
+    }
+  }
+}

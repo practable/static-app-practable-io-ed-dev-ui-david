@@ -1,9 +1,9 @@
 {
-"name": "roles", 
-"version": "1.0", 
-"date": 1751017686, 
-"aud": "https://app.practable.io/ed0/scenario-default-1.0",
-"roles": [
+  "name": "roles",
+  "version": "1.0",
+  "date": 1751017686,
+  "aud": "https://app.practable.io/ed0/scenario-default-1.0",
+  "roles": [
     {
       "roleId": "seismologist",
       "roleTitle": "The Disgraced Seismologist",
@@ -21,18 +21,29 @@
       "voteFactor": 1,
       "end_conditions": {
         "win": {
-          "integrity": { "greaterThan": true, "value": 65 },
-          "resonance": { "greaterThan": false, "value": 25 }
+          "integrity": {
+            "greaterThan": true,
+            "value": 65
+          },
+          "resonance": {
+            "greaterThan": false,
+            "value": 25
+          }
         },
         "ruin": {
-          "resonance": { "greaterThan": true, "value": 75 }
+          "resonance": {
+            "greaterThan": true,
+            "value": 75
+          }
         }
       },
       "end_descriptions": {
         "win": "Vindicated at last, the Seismologist watches as their predictive models are adopted into new national safety protocols. Their name is cleared, and they are reinstated as the leading authority on Titan behavior, finally able to grieve their past losses with peace.",
         "lose": "Though the city survives, the method used to stop Godzilla ignored their scientific approach entirely. They are left questioning their life's work, sidelined by politicians who preferred brute force over their nuanced theories, fading into obscurity once more.",
         "ruin": "The resonance cascade they failed to predict correctly triggers a secondary collapse that kills thousands. Blamed for the oversight, they are arrested for criminal negligence, their final broadcast a desperate, unheeded warning lost in the rubble of their own reputation."
-      }
+      },
+      "accessTitle": "Seismic lab clearance",
+      "accessDescription": "Access the lab’s private phase reference. Keep structural integrity high and resonance low."
     },
     {
       "roleId": "journalist",
@@ -51,17 +62,25 @@
       "voteFactor": 1,
       "end_conditions": {
         "win": {
-          "cohesion": { "greaterThan": true, "value": 65 }
+          "cohesion": {
+            "greaterThan": true,
+            "value": 65
+          }
         },
         "ruin": {
-          "cohesion": { "greaterThan": false, "value": 15 }
+          "cohesion": {
+            "greaterThan": false,
+            "value": 15
+          }
         }
       },
       "end_descriptions": {
         "win": "Their footage becomes the defining historical record of the attack, sparking widespread reforms in government transparency. They win a Pulitzer for their bravery, immortalized as the voice that held power accountable during humanity's darkest hour.",
         "lose": "Their story is buried under immediate reconstruction efforts; the public, exhausted by the trauma, chooses to forget rather than confront the truths uncovered. They continue reporting, but their expose becomes a footnote in history.",
         "ruin": "The chaos ignited by their broadcast leads directly to riots that cost innocent lives. Vilified by the surviving public as a fearmonger, they are forced into hiding, their career and credibility utterly destroyed by the anarchy they unleashed."
-      }
+      },
+      "accessTitle": "Press source access",
+      "accessDescription": "Read the private verification memo at the broadcast desk. Keep civil cohesion high."
     },
     {
       "roleId": "senator",
@@ -80,18 +99,29 @@
       "voteFactor": 1,
       "end_conditions": {
         "win": {
-          "cohesion": { "greaterThan": true, "value": 60 },
-          "contamination": { "greaterThan": false, "value": 30 }
+          "cohesion": {
+            "greaterThan": true,
+            "value": 60
+          },
+          "contamination": {
+            "greaterThan": false,
+            "value": 30
+          }
         },
         "ruin": {
-          "cohesion": { "greaterThan": false, "value": 10 }
+          "cohesion": {
+            "greaterThan": false,
+            "value": 10
+          }
         }
       },
       "end_descriptions": {
         "win": "Hailed as the architect of the recovery, the Senator rides a wave of public support into a historic political legacy. They successfully balance martial law with human rights, becoming a global symbol of steady leadership in a crisis.",
         "lose": "The city survives, but the economic and social cost of their decisions sparks a massive political backlash. They are forced to resign in disgrace, blamed for the harsh realities of the choices made, even if the city stands.",
         "ruin": "Their authorization of a catastrophic strategy leads to the total collapse of civil order. Facing a coup or mob justice, the Senator is dragged from the ruins of the command center, becoming the scapegoat for a city that no longer exists."
-      }
+      },
+      "accessTitle": "Command authority",
+      "accessDescription": "Read the private standing orders for Downtown Breach. Keep civil cohesion high and contamination low."
     },
     {
       "roleId": "engineer",
@@ -110,17 +140,25 @@
       "voteFactor": 1,
       "end_conditions": {
         "win": {
-          "integrity": { "greaterThan": true, "value": 65 }
+          "integrity": {
+            "greaterThan": true,
+            "value": 65
+          }
         },
         "ruin": {
-          "integrity": { "greaterThan": false, "value": 20 }
+          "integrity": {
+            "greaterThan": false,
+            "value": 20
+          }
         }
       },
       "end_descriptions": {
         "win": "The skeleton of the city remains standing, a living monument to their expertise. They lead the reconstruction effort personally, transforming the ruins into a safer, more resilient metropolis than before the attack.",
         "lose": "While lives were saved, the city's infrastructure is largely gutted. The Engineer spends the rest of their career managing a massive, demoralizing demolition and rebuild project, haunted by the buildings they couldn't save.",
         "ruin": "A catastrophic structural failure under their watch causes a secondary disaster, crushing survivors in a supposed 'safe zone'. Wracked with guilt and facing professional ruin, they are blamed for the engineering failures that doomed the rescue."
-      }
+      },
+      "accessTitle": "Infrastructure clearance",
+      "accessDescription": "Read the engineer’s private ramp load sign-off. Keep structural integrity high."
     },
     {
       "roleId": "technician",
@@ -139,17 +177,25 @@
       "voteFactor": 1,
       "end_conditions": {
         "win": {
-          "resonance": { "greaterThan": false, "value": 25 }
+          "resonance": {
+            "greaterThan": false,
+            "value": 25
+          }
         },
         "ruin": {
-          "resonance": { "greaterThan": true, "value": 75 }
+          "resonance": {
+            "greaterThan": true,
+            "value": 75
+          }
         }
       },
       "end_descriptions": {
         "win": "The sonic weapon works exactly as theorized, neutralizing the threat without a single drop of radioactive fallout. The Technician becomes a pioneer in non-lethal Titan deterrence, revolutionizing future defense strategies worldwide.",
         "lose": "The weapon manages to drive the creature away, but the technology is deemed too unreliable or costly for public trust after the crisis. The Technician's research is shelved, overshadowed by more 'traditional' military solutions.",
         "ruin": "The power overload causes the sonic array to explode, not only failing to stop the creature but causing a localized radioactive leak. Blamed for the technological disaster, the Technician is left to live with the knowledge that their 'clean' solution became another source of contamination."
-      }
+      },
+      "accessTitle": "Grid service access",
+      "accessDescription": "Read private auxiliary relay bench notes. Keep resonance low."
     },
     {
       "roleId": "administrator",
@@ -168,44 +214,55 @@
       "voteFactor": 1,
       "end_conditions": {
         "win": {
-          "cohesion": { "greaterThan": true, "value": 60 },
-          "contamination": { "greaterThan": false, "value": 25 }
+          "cohesion": {
+            "greaterThan": true,
+            "value": 60
+          },
+          "contamination": {
+            "greaterThan": false,
+            "value": 25
+          }
         },
         "ruin": {
-          "cohesion": { "greaterThan": false, "value": 10 }
+          "cohesion": {
+            "greaterThan": false,
+            "value": 10
+          }
         }
       },
       "end_descriptions": {
         "win": "Countless lives are saved due to their unwavering triage decisions. They are celebrated as a hero of the crisis, later founding a renowned institute for disaster medicine based on the lessons learned in the field hospital.",
         "lose": "Despite their best efforts, the chaos of the city overwhelms their medical resources, leading to a higher casualty count than anticipated. They retreat from public service, suffering from the compounded trauma of an impossible, losing battle.",
         "ruin": "The complete breakdown of order during triage leads to a stampede or riot within the hospital itself, resulting in a massacre under their own roof. Unable to live with the horror of a decision that cost so many lives, they are consumed by guilt and vanish from public life entirely."
-      }
+      },
+      "accessTitle": "Clinical dispatch access",
+      "accessDescription": "Read the receiving coordinator’s private transfer manifest note. Keep civil cohesion high and contamination low."
     }
   ],
-"skills": [
+  "skills": [
     {
       "skillName": "decisionMaking",
       "skillDescription": "Once per game you can make the decision for an event unilaterally."
-    }, 
+    },
     {
       "skillName": "communication",
       "skillDescription": "Once per game you can send 3 additional messages for that round"
-    }, 
+    },
     {
       "skillName": "dataAnalysis",
       "skillDescription": "Once per game you can see what the event scoring effects for one of the decisions will be"
-    }, 
+    },
     {
       "skillName": "logistics",
       "skillDescription": "Once per game you can randomly add +10 to a score. This could be a positive or negative effect."
-    }, 
+    },
     {
       "skillName": "problemSolving",
       "skillDescription": "Once per game you can access Secret documents"
-    }, 
+    },
     {
       "skillName": "leadership",
       "skillDescription": "Once per game you can see how other roles intend to vote."
     }
-]
+  ]
 }

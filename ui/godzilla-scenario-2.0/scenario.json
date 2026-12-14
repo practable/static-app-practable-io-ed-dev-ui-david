@@ -1,23 +1,81 @@
 {
-"name": "scenario", 
-"version": "1.0", 
-"date": 1751017686, 
-"aud": "https://app.practable.io/ed0/scenario-default-1.0",
-"scenario": {
-         "scenarioName": "Godzilla has attacked",
-         "scenarioIntroduction": "In the trembling heart of Seismic Protocol, six disparate experts find themselves trapped in a mobile command center as Godzilla breaches the city limits, their survival inextricably linked to a series of six catastrophic decisions that will define the fate of millions. As the Disgraced Seismologist deciphers the creature's rhythmic destruction, the Embedded Investigative Journalist holds the power to shatter or save public trust, while the Crisis Management Senator bears the burden of authorizing unthinkable escalation. Alongside them, the Structural Engineer fights to keep the city's skeleton from collapsing, the Bio-Acoustic Technician scrambles to weaponize sound against a living god, and the Emergency Medical Coordinator struggles to preserve human life amidst the chaos. Together, they must vote on every critical action—from sacrificing districts to blacking out hospitals—knowing that each choice will ripple through four vital metrics: Structural Integrity, Civil Cohesion, Bio-Energetic Resonance, and Collateral Contamination. With no single 'correct' path and every role driven by conflicting pressures, the team must navigate a moral and tactical labyrinth where success is not guaranteed for all, and the difference between a saved city and a radioactive graveyard lies in their ability to agree before the ground beneath them gives way.",
-         "scenarioRoundsToPlay": 6,
-         "scenarioMaxMessagesToSend": 2,
-         "scenarioMaxScoreEffectPerRound": 50,
-         "scenarioMaxSkillActivations": 1,
-         "scenarioWinConditions": 
-            {
-               "integrity": {"greaterThan": true, "value": 70}, 
-               "cohesion": {"greaterThan": true, "value": 65}, 
-               "contamination": {"greaterThan": false, "value": 25}, 
-               "resonance": {"greaterThan": false, "value": 25}
-            },
-         "scenarioWinDescription": "MISSION STATUS: GLOBAL VICTORY ACHIEVED \n \n Against overwhelming odds, your team has successfully navigated the crisis, neutralizing the Titan threat while preserving the city's future. Though the scars of battle remain, Structural Integrity holds firm enough for reconstruction, and Collateral Contamination levels are within safe limits, allowing survivors to return home. While Civil Cohesion has been tested by the harrowing choices you made, society remains intact, proving that your collective leadership prevented total annihilation. The city of Seismic Protocol stands battered but breathing—a testament to the difficult balance you struck between immediate survival and long-term hope.",
-         "scenarioLoseDescription": "MISSION STATUS: GLOBAL FAILURE – THE CITY HAS FALLEN \n \n Despite your best efforts, the cascading crises proved insurmountable, pushing the city past the point of no return. Critical Structural Integrity has collapsed into rubble, while Collateral Contamination levels have soared, rendering the zone a permanent, uninhabitable wasteland. With Civil Cohesion shattered into anarchy and the Titan's Bio-Energetic Resonance reaching an unstoppable apex, the coordinated response failed to save the population or the infrastructure. The story of Seismic Protocol ends not in recovery, but in total devastation—a somber reminder that when consensus fractures under pressure, the cost is everything."
+  "name": "scenario",
+  "version": "1.0",
+  "date": 1751017686,
+  "aud": "https://app.practable.io/ed0/scenario-default-1.0",
+  "scenario": {
+    "scenarioName": "Godzilla has attacked",
+    "scenarioIntroduction": "In the trembling heart of Seismic Protocol, six disparate experts find themselves trapped in a mobile command center as Godzilla breaches the city limits, their survival inextricably linked to a series of six catastrophic decisions that will define the fate of millions. As the Disgraced Seismologist deciphers the creature's rhythmic destruction, the Embedded Investigative Journalist holds the power to shatter or save public trust, while the Crisis Management Senator bears the burden of authorizing unthinkable escalation. Alongside them, the Structural Engineer fights to keep the city's skeleton from collapsing, the Bio-Acoustic Technician scrambles to weaponize sound against a living god, and the Emergency Medical Coordinator struggles to preserve human life amidst the chaos. Together, they must vote on every critical action—from sacrificing districts to blacking out hospitals—knowing that each choice will ripple through four vital metrics: Structural Integrity, Civil Cohesion, Bio-Energetic Resonance, and Collateral Contamination. With no single 'correct' path and every role driven by conflicting pressures, the team must navigate a moral and tactical labyrinth where success is not guaranteed for all, and the difference between a saved city and a radioactive graveyard lies in their ability to agree before the ground beneath them gives way.",
+    "scenarioRoundsToPlay": 6,
+    "scenarioMaxMessagesToSend": 4,
+    "scenarioMaxScoreEffectPerRound": 50,
+    "scenarioMaxSkillActivations": 1,
+    "scenarioEndings": [
+      {
+        "id": "recovery",
+        "title": "A City That Can Rebuild",
+        "conditions": {
+          "integrity": {
+            "min": 35
+          },
+          "cohesion": {
+            "min": 40
+          },
+          "resonance": {
+            "max": 30
+          },
+          "contamination": {
+            "max": 50
+          }
+        },
+        "description": "At dawn, the seismic watch records a full hour without a new surge. Survey crews reopen a corridor between the receiving hospitals and the evacuation camps. Residents begin returning street by street as inspectors clear buildings and publish the boundaries of contaminated ground.\n\nThe city has enough working infrastructure and public cooperation to begin rebuilding. The first meeting about reconstruction is held in a school gym. Before anyone discusses what to build, the families read the names of those who are still missing."
+      },
+      {
+        "id": "titan-active",
+        "title": "The Last Convoys",
+        "conditions": {
+          "resonance": {
+            "min": 55
+          }
+        },
+        "description": "The command center picks up another spike before the first convoy reaches the city limits. Dispatch closes the previous route and sends the remaining vehicles through a corridor marked by portable lights. Crews leave equipment behind to make room for people.\n\nBy morning, the emergency operations center has moved outside the city. Its first priority is keeping the evacuation routes open. The watch continues to report fresh activity inside the perimeter, and families at the reception centers wait for word of the last convoys."
+      },
+      {
+        "id": "exclusion-zone",
+        "title": "The Exclusion Zone",
+        "conditions": {
+          "contamination": {
+            "min": 65
+          }
+        },
+        "description": "The first sampling teams return with readings that put several districts beyond safe occupancy. A new perimeter goes up before the missing-person lists are finished. At the checkpoints, displaced residents queue to request medicine, documents, and the few belongings recovery crews can retrieve.\n\nThe city becomes a cleanup operation under long-term supervision. Officials publish a map of the affected streets and a schedule for retesting. At the shelters, people begin arranging school places and work in towns they had expected to visit for only a few days."
+      },
+      {
+        "id": "collapse",
+        "title": "A City Across the River",
+        "conditions": {
+          "integrity": {
+            "max": 20
+          }
+        },
+        "description": "Inspectors close the remaining cross-city routes. The roads that held through the attack can no longer carry rescue vehicles, and the hospitals move their patients to reception sites outside the damaged core. Recovery crews mark buildings by hand when the city network drops out.\n\nThe council transfers essential services across the river. From there, planners work out which neighborhoods can be reconnected and which will need to be rebuilt from the ground up. The city’s address remains on the map while much of its daily life moves elsewhere."
+      },
+      {
+        "id": "fracture",
+        "title": "The Districts Go Their Own Way",
+        "conditions": {
+          "cohesion": {
+            "max": 30
+          }
+        },
+        "description": "The emergency broadcast still reaches the districts, but many local teams have stopped taking its instructions. Neighborhood committees set their own shelter rules and publish competing lists of missing residents. Relief drivers begin negotiating directly with local organizers to get deliveries through.\n\nThe first agreement after the crisis covers a single shared ambulance route. It takes hours to settle who will staff the checkpoints. Each further agreement will depend on what officials disclose about the decisions made during the attack."
+      },
+      {
+        "id": "fragile",
+        "title": "A Provisional Return",
+        "conditions": {},
+        "description": "The incident desk approves limited entry to a handful of streets. Residents receive short access windows to check their homes or collect medication. Beyond those streets, crews continue inspecting structures, monitoring the creature, and sampling the ground.\n\nThe command center hands over to a smaller recovery team with a list of unresolved risks. Each morning’s report determines whether more people can come back or whether the gates must close again."
       }
+    ]
+  }
 }

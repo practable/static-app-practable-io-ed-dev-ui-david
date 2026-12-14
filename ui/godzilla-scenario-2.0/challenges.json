@@ -1,338 +1,358 @@
 {
   "truth-leak": {
-    "title": "Assemble the transmission",
-    "source": "Broadcast desk \u00b7 Editorial checklist",
-    "brief": "The public feed is on hold. Assemble a packet that the broadcast desk can process.",
-    "evidence": "The rescue bulletin can go out with a verified summary. Raw records require the complete statement and the live feed. A hold order takes only the incident reference and stays on the internal channel.",
-    "controls": [
-      {
-        "label": "Evidence",
-        "items": [
-          "Raw records",
-          "Verified summary",
-          "Incident reference"
-        ]
-      },
-      {
-        "label": "Message",
-        "items": [
-          "Rescue bulletin",
-          "Hold order",
-          "Complete statement"
-        ]
-      },
-      {
-        "label": "Channel",
-        "items": [
-          "Internal channel",
-          "Public bulletin",
-          "Live feed"
-        ]
-      }
+    "mode": "password",
+    "title": "Unlock the broadcast terminal",
+    "brief": "Recover the terminal password. A successful login authorizes three publication policies. Three failed attempts enforce an information blackout.",
+    "source": "Intercept Report · Desk annotation",
+    "evidence": "The terminal accepts a password tied to the night handover. The local copy of the handover records is missing.",
+    "password": "LANTERN",
+    "attempts": 3,
+    "success": "controlled-release",
+    "fallback": "information-blackout",
+    "authorized": [
+      "transparency-broadcast",
+      "controlled-release",
+      "information-blackout"
     ],
-    "solutions": {
-      "transparency-broadcast": [
-        0,
-        2,
-        2
-      ],
-      "controlled-release": [
-        1,
-        0,
-        1
-      ],
-      "information-blackout": [
-        2,
-        1,
-        0
-      ]
+    "handover": {
+      "role": "senator",
+      "decision": "information-blackout",
+      "variant": 0,
+      "notice": "The senator let the broadcast terminal’s hold order stand."
     }
   },
   "resonance-cascade": {
-    "title": "Trace a route through the city",
-    "source": "Command survey \u00b7 Incident routing overlay",
-    "brief": "Match a starting point, a route marker, and an endpoint on the survey overlay. Each complete route commits city resources.",
-    "evidence": "The grid station connects to the control room through marker K. The surface assembly point reaches the underground shelters through marker R. Marker M crosses the bridge into the mainland exclusion zone.",
-    "controls": [
+    "mode": "wave",
+    "title": "Tune the counter-wave",
+    "brief": "Choose a signal to suppress. Tune one counter-wave so the residual trace runs flat along zero, then transmit. Each signal corresponds to a different response.",
+    "source": "Seismic console · Calibration notes",
+    "evidence": "The traces are live. The transmitter can generate one correction cycle at a time. A calibration card was issued before the console came online.",
+    "controls": {
+      "period": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "amplitude": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "phase": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270,
+        315
+      ]
+    },
+    "targets": [
       {
-        "label": "Start",
-        "items": [
-          "Surface assembly point",
-          "Bridge approach",
-          "Grid station"
-        ]
+        "name": "Central grid harmonics",
+        "description": "Cancel the oscillation through the central power network. The counter-wave requires a citywide blackout.",
+        "period": 4,
+        "amplitude": 2.5,
+        "phase": 45,
+        "decision": "frequency-dampening"
       },
       {
-        "label": "Route marker",
-        "items": [
-          "M",
-          "K",
-          "R"
-        ]
+        "name": "Tunnel approach harmonics",
+        "description": "Cancel the oscillation at the tunnel entrances. Command will send evacuees underground while the surface continues to shake.",
+        "period": 6,
+        "amplitude": 1.5,
+        "phase": 270,
+        "decision": "subterranean-shelters"
       },
       {
-        "label": "Endpoint",
-        "items": [
-          "Control room",
-          "Underground shelters",
-          "Mainland exclusion zone"
-        ]
+        "name": "Main bridge harmonics",
+        "description": "Cancel the oscillation at the bridge long enough for command to isolate the crossing. The bridge will be sacrificed.",
+        "period": 3,
+        "amplitude": 3,
+        "phase": 135,
+        "decision": "sacrifice-bridge"
       }
     ],
-    "solutions": {
-      "frequency-dampening": [
-        2,
-        1,
-        0
-      ],
-      "subterranean-shelters": [
-        0,
-        2,
-        1
-      ],
-      "sacrifice-bridge": [
-        1,
-        0,
-        2
-      ]
+    "handover": {
+      "role": "seismologist",
+      "decision": "subterranean-shelters",
+      "variant": 0,
+      "notice": "The seismologist asked command to move evacuees into the shelters while the surface shook."
     }
   },
   "skyway-collapse": {
-    "title": "Pair crews with an evacuation corridor",
-    "source": "Incident desk \u00b7 Corridor access bulletin",
-    "brief": "The incident desk needs a compatible crew, access point, and destination on the dispatch board.",
-    "evidence": "The crane crew is cleared for the upper ramp and can hold access to the road convoy. The cordon crew covers the park gate and the park muster point. Transit guides have keys for the service stairs leading to the subway.",
-    "controls": [
-      {
-        "label": "Crew",
-        "items": [
-          "Crane crew",
-          "Transit guides",
-          "Cordon crew"
-        ]
-      },
-      {
-        "label": "Access point",
-        "items": [
-          "Park gate",
-          "Upper ramp",
-          "Service stairs"
-        ]
-      },
-      {
-        "label": "Destination",
-        "items": [
-          "Subway",
-          "Park muster point",
-          "Road convoy"
-        ]
-      }
+    "mode": "order",
+    "title": "Sequence the evacuation convoy",
+    "brief": "Reorder seven vehicles under the movement order. Balance reconnaissance, bridge work, and patient priority. Command grades the whole sequence against six constraints.",
+    "source": "Transport bulletin · Convoy rules",
+    "evidence": "The convoy board is taking dispatch orders. A signed movement order sets out the constraints for the crossing.",
+    "items": [
+      "Bus",
+      "Flatbed",
+      "Scout",
+      "Supply Van",
+      "Ambulance",
+      "Crane",
+      "Escort"
     ],
-    "solutions": {
-      "improvised-stabilization": [
-        0,
-        1,
-        2
+    "rules": [
+      [
+        "first",
+        "Scout"
       ],
-      "controlled-demolition": [
-        2,
-        0,
-        1
+      [
+        "last",
+        "Escort"
       ],
-      "subway-diversion": [
-        1,
-        2,
-        0
+      [
+        "adjacent",
+        "Crane",
+        "Flatbed"
+      ],
+      [
+        "before",
+        "Ambulance",
+        "Bus"
+      ],
+      [
+        "before",
+        "Flatbed",
+        "Bus"
+      ],
+      [
+        "before",
+        "Ambulance",
+        "Supply Van"
       ]
-    }
+    ],
+    "outcomes": [
+      "subway-diversion",
+      "controlled-demolition",
+      "improvised-stabilization"
+    ],
+    "handover": {
+      "role": "engineer",
+      "decision": "subway-diversion",
+      "variant": 0,
+      "notice": "The engineer handed the traffic queue to transit guides when the convoy missed its dispatch window."
+    },
+    "draftVersion": 2,
+    "stabilizationMinimum": 6,
+    "demolitionMinimum": 4
   },
   "hospital-breach": {
-    "title": "Allocate the evacuation teams",
-    "source": "Field hospital \u00b7 Transport board",
-    "brief": "Dispatch two transport teams. Set each team's assignment and reserve the receiving area that can accept the resulting transfers.",
-    "evidence": "The intensive-care annex accepts critical transfers only. The relief hall accepts ambulatory patients only. The split reception point can receive both groups, provided one team is assigned to each group. For split transfers, Alpha has priority access to the critical ward. Sending Bravo there introduces a delay.",
-    "controls": [
+    "mode": "allocation",
+    "title": "Allocate the last evacuation transport",
+    "brief": "Assign patients to receiving sites within the transport and bed limits. The sites provide different kinds of support. Before dispatching, explain what you prioritized and who bears the cost of waiting.",
+    "source": "Field hospital · Capacity sheet",
+    "evidence": "Space on a vehicle does not guarantee a receiving bed. Compare each patient’s transport footprint and support needs with the receiving worksheet.",
+    "capacity": 6,
+    "patients": [
       {
-        "label": "Team Alpha",
-        "items": [
-          "Critical transfers",
-          "Ambulatory patients"
-        ]
+        "id": "M-01",
+        "group": "monitored",
+        "need": "continuous monitoring",
+        "space": 2
       },
       {
-        "label": "Team Bravo",
-        "items": [
-          "Ambulatory patients",
-          "Critical transfers"
-        ]
+        "id": "A-01",
+        "group": "ambulatory",
+        "need": "observation",
+        "space": 1
       },
       {
-        "label": "Receiving area",
-        "items": [
-          "Split reception point",
-          "Relief hall",
-          "Intensive-care annex"
-        ]
+        "id": "M-02",
+        "group": "monitored",
+        "need": "monitored isolation",
+        "space": 2
+      },
+      {
+        "id": "A-02",
+        "group": "ambulatory",
+        "need": "isolation",
+        "space": 1
+      },
+      {
+        "id": "M-03",
+        "group": "monitored",
+        "need": "continuous monitoring",
+        "space": 2
+      },
+      {
+        "id": "A-03",
+        "group": "ambulatory",
+        "need": "observation",
+        "space": 1
+      },
+      {
+        "id": "A-04",
+        "group": "ambulatory",
+        "need": "assisted transfer",
+        "space": 2
       }
     ],
-    "solutions": {
-      "critical-care": [
-        0,
-        1,
-        2
-      ],
-      "mass-evacuation": [
-        1,
-        0,
-        1
-      ],
-      "risk-all": [
-        [
-          0,
-          0,
-          0
-        ],
-        [
-          1,
-          1,
-          0
+    "outcomes": [
+      "critical-care",
+      "mass-evacuation",
+      "risk-all"
+    ],
+    "handover": {
+      "role": "administrator",
+      "decision": "mass-evacuation",
+      "variant": 0,
+      "notice": "The medical coordinator sent the ambulatory patients who could reach the available transport."
+    },
+    "minimumPerGroup": 2,
+    "sites": [
+      {
+        "id": "annex",
+        "name": "Critical Care Annex",
+        "beds": 2,
+        "accepts": [
+          "continuous monitoring"
         ]
-      ]
-    }
+      },
+      {
+        "id": "hall",
+        "name": "Relief Hall",
+        "beds": 3,
+        "accepts": [
+          "observation",
+          "assisted transfer"
+        ]
+      },
+      {
+        "id": "isolation",
+        "name": "Isolation Unit",
+        "beds": 1,
+        "accepts": [
+          "isolation",
+          "monitored isolation"
+        ]
+      }
+    ]
   },
   "power-criticality": {
-    "title": "Balance the emergency power ledger",
-    "source": "Dispatch console \u00b7 Reserve ledger",
-    "brief": "Allocate exactly eight reserve units among three circuits. The console accepts only the complete reserve profiles in the ledger.",
-    "evidence": "A protected service needs three units. If one public service is suspended, leave it at zero and assign five to the response reserve. If both services stay protected, assign both three units and put the remaining two on the unstable response circuit. Use the standard relay when a service is suspended. The unstable circuit accepts either the direct relay or the buffered relay. The buffer absorbs surges.",
-    "controls": [
-      {
-        "label": "Medical services",
-        "items": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "label": "Residential services",
-        "items": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "label": "Response reserve",
-        "items": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "label": "Relay",
-        "items": [
-          "Buffered",
-          "Standard",
-          "Direct"
-        ]
-      }
-    ],
-    "solutions": {
-      "divert-power-medical": [
+    "mode": "circuit",
+    "title": "Trace the emergency feeder",
+    "brief": "Rotate conductor tiles to complete a continuous route from IN to one district. The marked switch redirects the feed, but every bend and link still needs to line up. Green conductors have continuity from IN. A live branch ending at an open port fails inspection on MED and RES. Command can accept that risk on AUX.",
+    "source": "Power grid · Breaker legend",
+    "evidence": "The lines are labeled MED, RES, and AUX. The paper breaker legend is missing from its cabinet.",
+    "rows": 5,
+    "columns": 7,
+    "sourceRow": 2,
+    "tiles": [
+      [
+        0,
         0,
         3,
         5,
-        1
-      ],
-      "divert-power-residential": [
         3,
         0,
-        5,
-        1
+        0
       ],
-      "overload-weapon-system": [
-        [
-          3,
-          3,
-          2,
-          2
-        ],
-        [
-          3,
-          3,
-          2,
-          0
-        ]
+      [
+        0,
+        0,
+        10,
+        0,
+        12,
+        5,
+        5
+      ],
+      [
+        5,
+        5,
+        10,
+        3,
+        9,
+        5,
+        5
+      ],
+      [
+        0,
+        9,
+        6,
+        12,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        5,
+        5,
+        5,
+        5,
+        11
       ]
+    ],
+    "switches": {
+      "16": [
+        10,
+        9,
+        12
+      ],
+      "34": [
+        11,
+        10
+      ]
+    },
+    "handover": {
+      "role": "technician",
+      "decision": "divert-power-residential",
+      "variant": 0,
+      "notice": "The technician isolated the residential feeder to keep the hospitals operating while the reserve came online."
+    },
+    "terminals": {
+      "1": {
+        "label": "MED",
+        "decision": "divert-power-medical"
+      },
+      "2": {
+        "label": "RES",
+        "decision": "divert-power-residential"
+      },
+      "4": {
+        "label": "AUX",
+        "decision": "overload-weapon-system",
+        "allowsOpenBranch": true
+      }
     }
   },
   "downtown-breach": {
-    "title": "Authenticate the final command",
-    "source": "Command desk \u00b7 Signal key",
-    "brief": "Reconstruct a three-part authentication key from the command desk's signal log.",
-    "evidence": "The high-authority channel takes the red seal and challenge word ASH. The evacuation channel takes the white seal and challenge word EXIT. The diversion channel takes the blue seal and challenge word ECHO.",
-    "controls": [
-      {
-        "label": "Channel",
-        "items": [
-          "Evacuation",
-          "Diversion",
-          "High authority"
-        ]
-      },
-      {
-        "label": "Seal",
-        "items": [
-          "Red",
-          "White",
-          "Blue"
-        ]
-      },
-      {
-        "label": "Challenge word",
-        "items": [
-          "ECHO",
-          "ASH",
-          "EXIT"
-        ]
-      }
+    "mode": "deduction",
+    "title": "Locate the extraction beacon",
+    "brief": "Mark the beacon on the grid. A correct fix authorizes all three responses. One matching bearing prompts withdrawal. A marker matching neither invokes the emergency strike.",
+    "source": "Downtown dispatch · Beacon bearings",
+    "evidence": "The beacon fix needs two independent bearings. One was written down at the shelter. The other came in over a separate field channel.",
+    "rows": 4,
+    "columns": 5,
+    "landmarks": {
+      "6": "Shelter",
+      "18": "Relay"
+    },
+    "outcomes": [
+      "tactical-strike",
+      "full-withdrawal",
+      "distraction-barrage"
     ],
-    "solutions": {
-      "tactical-strike": [
-        2,
-        0,
-        1
-      ],
-      "full-withdrawal": [
-        0,
-        1,
-        2
-      ],
-      "distraction-barrage": [
-        1,
-        2,
-        0
-      ]
+    "authorized": [
+      "distraction-barrage",
+      "full-withdrawal",
+      "tactical-strike"
+    ],
+    "handover": {
+      "role": "administrator",
+      "decision": "full-withdrawal",
+      "variant": 0,
+      "notice": "The medical coordinator called for withdrawal when command could not verify a position."
     }
   }
 }

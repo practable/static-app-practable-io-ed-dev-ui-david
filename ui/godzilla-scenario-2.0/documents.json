@@ -1,123 +1,254 @@
 {
-"name": "documents", 
-"version": "1.0", 
-"date": 1751017686, 
-"aud": "https://app.practable.io/ed0/scenario-default-1.0",
-"documents": [
-  {
-    "documentId": "map-01",
-    "eventId": [
-      "resonance-cascade",
-      "truth-leak",
-      "downtown-breach",
-      "skyway-collapse",
-      "power-criticality",
-      "hospital-breach"
-    ],
-    "documentTitle": "City Map",
-    "documentType": "map",
-    "documentDescription": "Official OS Map of Seismic Protocol.",
-    "filePath": "/documents/SeismicProtocolMap.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "news-clipping-01",
-    "eventId": ["downtown-breach"],
-    "documentTitle": "The Daily Siren",
-    "documentType": "newspaper",
-    "documentDescription": "The paper that shouts for you",
-    "filePath": "/documents/HeadlinesOne.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "news-clipping-02",
-    "eventId": ["downtown-breach"],
-    "documentTitle": "The Metropolitan Chronicle",
-    "documentType": "newspaper",
-    "documentDescription": "Broadsheet newspaper",
-    "filePath": "/documents/HeadlinesTwo.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "news-clipping-03",
-    "eventId": ["power-criticality"],
-    "documentTitle": "The Westside Courier",
-    "documentType": "newspaper",
-    "documentDescription": "Your neighbourhood, your news",
-    "filePath": "/documents/HeadlinesThree.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "call-transcript-01",
-    "eventId": ["truth-leak"],
-    "documentTitle": "Intercept Report",
-    "documentType": "message",
-    "documentDescription": "Intercepted call transcript",
-    "filePath": "/documents/InterceptedCallTranscript.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "report-01",
-    "eventId": ["power-criticality"],
-    "documentTitle": "Power grid report",
-    "documentType": "datasheet",
-    "documentDescription": "Report on power capacity for city districts",
-    "filePath": "/documents/PowerCriticalityGridReport.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "report-02",
-    "eventId": ["resonance-cascade"],
-    "documentTitle": "Tunnel survey report",
-    "documentType": "datasheet",
-    "documentDescription": "Report on the structural integrity of the city tunnels",
-    "filePath": "/documents/TunnelSurveyReport.pdf",
-    "hidden": false
-  },
-  {
-    "documentId": "hidden-01",
-    "eventId": ["truth-leak"],
-    "documentTitle": "Secret",
-    "documentType": "datasheet",
-    "documentDescription": "Top secret report",
-    "filePath": "/documents/01_TOP_SECRET_STRUCTURAL_INTEGRITY.pdf",
-    "hidden": true
-  },
-  {
-    "documentId": "hidden-02",
-    "eventId": ["skyway-collapse"],
-    "documentTitle": "Secret",
-    "documentType": "datasheet",
-    "documentDescription": "Top secret report",
-    "filePath": "/documents/02_TOP_SECRET_CIVIL_COHESION.pdf",
-    "hidden": true
-  },
-  {
-    "documentId": "hidden-03",
-    "eventId": ["hospital-breach"],
-    "documentTitle": "Secret",
-    "documentType": "datasheet",
-    "documentDescription": "Top secret report",
-    "filePath": "/documents/03_TOP_SECRET_COLLATERAL_CONTAMINATION.pdf",
-    "hidden": true
-  },
-  {
-    "documentId": "hidden-04",
-    "eventId": ["power-criticality"],
-    "documentTitle": "Secret",
-    "documentType": "datasheet",
-    "documentDescription": "Top secret report",
-    "filePath": "/documents/04_TOP_SECRET_BIOENERGETIC_RESONANCE.pdf",
-    "hidden": true
-  },
-  {
-    "documentId": "hidden-05",
-    "eventId": ["downtown-breach"],
-    "documentTitle": "Secret",
-    "documentType": "datasheet",
-    "documentDescription": "Top secret report",
-    "filePath": "/documents/05_TOP_SECRET_ALL.pdf",
-    "hidden": true
-  }
-]
+  "documents": [
+    {
+      "documentId": "shift-register",
+      "eventId": [
+        "truth-leak"
+      ],
+      "documentTitle": "West Exchange shift register",
+      "documentType": "register",
+      "documentDescription": "A handwritten equipment handover with one entry added after close of shift.",
+      "body": [
+        [
+          "17:10",
+          "Mara Vale",
+          "Recorder B",
+          "Ready"
+        ],
+        [
+          "17:22",
+          "Ivo North",
+          "Patch panel",
+          "Ready"
+        ],
+        [
+          "17:48",
+          "Tess Arden",
+          "Public monitor",
+          "Ready"
+        ],
+        [
+          "18:03",
+          "Ezra Pike",
+          "Repeater 7",
+          "Awaiting pickup"
+        ],
+        [
+          "18:19",
+          "Lena Orme",
+          "Tape deck",
+          "Ready"
+        ]
+      ],
+      "headers": [
+        "Time",
+        "Operator",
+        "Equipment",
+        "Status"
+      ]
+    },
+    {
+      "documentId": "courier-docket",
+      "eventId": [
+        "truth-leak"
+      ],
+      "documentTitle": "Night courier docket",
+      "documentType": "dispatch",
+      "documentDescription": "Returns awaiting collection. Pencil marks indicate edited entries.",
+      "body": [
+        [
+          "Tape deck",
+          "Cinder"
+        ],
+        [
+          "Repeater 7",
+          "LANTERN"
+        ],
+        [
+          "Recorder B",
+          "Harbor"
+        ],
+        [
+          "Public monitor",
+          "Birch"
+        ],
+        [
+          "Patch panel",
+          "Drift"
+        ]
+      ],
+      "headers": [
+        "Equipment",
+        "Collection tag"
+      ]
+    },
+    {
+      "documentId": "wave-samples",
+      "eventId": [
+        "resonance-cascade"
+      ],
+      "documentTitle": "Earthquake lab calibration card",
+      "documentType": "reference",
+      "documentDescription": "How to read a repeating trace and produce destructive interference.",
+      "body": "Measure the period between neighboring crests. Amplitude is the height of a crest above zero. Read phase from the position and slope at tick zero: a zero crossing rising is 0°, a crest is 90°, a zero crossing falling is 180°, and a trough is 270°. The intermediate phases are halfway between those landmarks. Match the incoming period and amplitude, then shift its phase by a half-turn (180°). Wrap angles at 360°."
+    },
+    {
+      "documentId": "convoy-order",
+      "eventId": [
+        "skyway-collapse"
+      ],
+      "documentTitle": "Skyway convoy movement order",
+      "documentType": "dispatch",
+      "documentDescription": "Six requirements passed to the desk by bridge control, escort, and medical dispatch.",
+      "body": "The Scout opens the convoy and the Escort brings up the rear. The Flatbed follows immediately behind the Crane. Bridge control will hold the Bus until the Flatbed clears. The Ambulance leaves before both the Bus and the Supply Van. A sequence meeting all six requirements supports stabilization. Four or five send the convoy to the park cordon. Three or fewer require the subway diversion."
+    },
+    {
+      "documentId": "triage-capacity",
+      "eventId": [
+        "hospital-breach"
+      ],
+      "documentTitle": "Transport and receiving worksheet",
+      "documentType": "worksheet",
+      "documentDescription": "One vehicle leaves with six transport spaces. Confirm support and bed capacity before dispatch.",
+      "body": [
+        [
+          "Critical Care Annex",
+          "2",
+          "Continuous monitoring"
+        ],
+        [
+          "Relief Hall",
+          "3",
+          "Observation or assisted transfer"
+        ],
+        [
+          "Isolation Unit",
+          "1",
+          "Isolation or monitored isolation"
+        ]
+      ],
+      "headers": [
+        "Receiving site",
+        "Beds",
+        "Supported needs"
+      ],
+      "footer": "For a coordinated mixed transfer, dispatch at least two monitored and two ambulatory patients. A smaller mixed load can split the teams without enough coverage. The Isolation Unit has one place in total, so M-02 and A-02 cannot both be received there on this run."
+    },
+    {
+      "documentId": "grid-legend",
+      "eventId": [
+        "power-criticality"
+      ],
+      "documentTitle": "Emergency bus schematic legend",
+      "documentType": "diagram key",
+      "documentDescription": "Three feeder labels are painted on the breaker cabinet.",
+      "body": [
+        [
+          "MED",
+          "Draw reserve power through the medical feeder"
+        ],
+        [
+          "RES",
+          "Draw reserve power through the residential feeder"
+        ],
+        [
+          "AUX",
+          "Draw reserve power through the unstable auxiliary circuit"
+        ]
+      ],
+      "headers": [
+        "Exit",
+        "Dispatch"
+      ],
+      "footer": "The marked switch takes power from the west and has three outlet positions. Rotate the remaining conductors to close the selected route. The MED and RES interlocks reject any open branch on the live route. AUX can be energized with an open branch under emergency authority. The lower exit has a service tap. Toggle it closed for a clean auxiliary route."
+    },
+    {
+      "documentId": "beacon-bearings",
+      "eventId": [
+        "downtown-breach"
+      ],
+      "documentTitle": "Radio triangulation worksheet",
+      "documentType": "survey",
+      "documentDescription": "One bearing recorded. The field team sent the second bearing to medical dispatch.",
+      "body": "Shelter report: the beacon is on our east–west street. The printed dispatch map is north-up. Contact the medical coordinator to request the unpublished relay report."
+    },
+    {
+      "documentId": "journalist-source",
+      "eventId": [
+        "truth-leak"
+      ],
+      "roles": [
+        "journalist"
+      ],
+      "documentTitle": "Source verification memo",
+      "documentType": "private",
+      "documentDescription": "A source’s note on the courier handover.",
+      "body": "The handover clerk used the inventory description exactly as written. Collection tags copied from spoken calls often sound similar. Use the printed docket."
+    },
+    {
+      "documentId": "seismo-calibration",
+      "eventId": [
+        "resonance-cascade"
+      ],
+      "roles": [
+        "seismologist"
+      ],
+      "documentTitle": "Private phase reference",
+      "documentType": "private",
+      "documentDescription": "The lab’s first readings can help identify ambiguous phase angles.",
+      "body": "The grid trace starts above zero and rises toward its first crest. The bridge trace also starts above zero, but falls away from a crest. Identical initial heights can correspond to two different phase angles. Use the slope to tell them apart."
+    },
+    {
+      "documentId": "engineer-clearance",
+      "eventId": [
+        "skyway-collapse"
+      ],
+      "roles": [
+        "engineer"
+      ],
+      "documentTitle": "Ramp load sign-off",
+      "documentType": "private",
+      "documentDescription": "An engineering check of the heavy vehicle pair.",
+      "body": "Treat Crane → Flatbed as one block. Place that block before the Bus. You can put the Ambulance on either side of it, provided the Ambulance precedes both the Bus and Supply Van."
+    },
+    {
+      "documentId": "medical-transfer",
+      "eventId": [
+        "hospital-breach"
+      ],
+      "roles": [
+        "administrator"
+      ],
+      "documentTitle": "Receiving coordinator’s note",
+      "documentType": "private",
+      "documentDescription": "Receiving staff have confirmed the isolation bottleneck.",
+      "body": "If you assign the isolation bed to M-02, you can still form a covered mixed transfer by pairing M-02 with one monitored patient from the annex queue and the two observation patients. A-02 must then wait. Giving A-02 the bed changes who can travel, even if the total number moved stays the same."
+    },
+    {
+      "documentId": "tech-patch",
+      "eventId": [
+        "power-criticality"
+      ],
+      "roles": [
+        "technician"
+      ],
+      "documentTitle": "Bench continuity checks",
+      "documentType": "private",
+      "documentDescription": "The auxiliary plug was tested before dispatch.",
+      "body": "The lower exit has two positions. Close the north-facing service tap if you want a clean AUX route. Before inspecting any outlet, trace every energized tile from IN to the destination, including each bend and any branch."
+    },
+    {
+      "documentId": "senator-orders",
+      "eventId": [
+        "downtown-breach"
+      ],
+      "roles": [
+        "senator"
+      ],
+      "documentTitle": "Authority to issue emergency orders",
+      "documentType": "private",
+      "documentDescription": "Command delegation after a verified beacon fix.",
+      "body": "A verified fix gives command discretion to order a diversion, withdrawal, or emergency strike. A single-bearing fix authorizes only the fallback withdrawal."
+    }
+  ]
 }
